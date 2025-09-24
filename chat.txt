@@ -1,0 +1,6 @@
+./
+.
+chat.txt
+content_log.txt
+hello-world/
+net.log
